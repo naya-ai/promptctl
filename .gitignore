@@ -1,0 +1,4 @@
+/promptctl
+/bin/
+*.test
+.promptctl/
